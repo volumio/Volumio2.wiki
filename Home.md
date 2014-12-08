@@ -4,7 +4,7 @@ This REPO will contain the new Version of Volumio WebUI in NODE JS.
 
 ## Architecture Overview
 
-![](http://volumio.org/forum/resources/image/375)
+![](http://volumio.org/wp-content/uploads/VolumioArchitecture.gif)
 see [http://volumio.org/forum/dedicated-volumio-database-and-play-queue-t1855-10.html](Architecture Ovierview Thread on Volumio Forum)
 
 ## Current Development 
