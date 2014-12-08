@@ -4,7 +4,7 @@ This page serves as explanation to the code developed in relation to the Volumio
 
 # Interfaces
 Interfaces Module have the duty to take care of all the incoming request. There will be one interface for the WebUI, one interface for MPD third parties clients, one interface for Spotify Clients etc
-Every interface must parse the specific request and translate it in the Volumio Core format, so every interface will postpone the (translated) request to the Volumio Core Module.
+Every interface must parse the specific request and translate it in the Volumio Core format, so every interface will forward the (translated) request to the Volumio Core Module.
 Once Volumio core has executed the requested command, it will pass the response to the caller, it's duty of the caller to take the Volumio Core Response and translate it in the specific format for the client.
 
 For examples see : interface-mpd and interface-webUI
