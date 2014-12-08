@@ -1,3 +1,7 @@
+# Introduction
+This page serves as explanation to the code developed in relation to the Volumio forum discussion at : 
+[Volumio Architecture](http://volumio.org/forum/dedicated-volumio-database-and-play-queue-t1855-10.html)
+
 # Interfaces
 Interfaces Module have the duty to take care of all the incoming request. There will be one interface for the WebUI, one interface for MPD third parties clients, one interface for Spotify Clients etc
 Every interface must parse the specific request and translate it in the Volumio Core format, so every interface will postpone the (translated) request to the Volumio Core Module.
