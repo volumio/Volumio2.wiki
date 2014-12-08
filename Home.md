@@ -7,13 +7,17 @@ This REPO will contain the new Version of Volumio WebUI in NODE JS.
 ![](http://volumio.org/forum/resources/image/375)
 see [http://volumio.org/forum/dedicated-volumio-database-and-play-queue-t1855-10.html](Architecture Ovierview Thread on Volumio Forum)
 
-## Current Development (see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
+## Current Development 
+
+(see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
 
 * Volumio core Architecture
 * WebUI & Third Client Abstraction Layer
 * Main Playback Functions
 
-## TODO LIST (see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
+## TODO LIST 
+
+(see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
 
 * DB Management (playback queue, file db, settings db, engine db)
 * Settings Management (write conf files, network interfaces, NAS mounts)
