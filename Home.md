@@ -1,6 +1,6 @@
 # Volumio WebUI NODE
 
-This REPO will contain the new Version of Volumio WebUI in NODE JS. 
+This repo will contain the new version of Volumio WebUI in NODE JS. 
 
 ## Architecture Overview
 
