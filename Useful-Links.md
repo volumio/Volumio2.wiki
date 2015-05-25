@@ -1,22 +1,22 @@
-### Volumio
+## Volumio
 * [Volumio 2 Repo](https://github.com/volumio/Volumio2)
 * [Volumio 1 WebUI Repo](https://github.com/volumio/Volumio-WebUI)
 
-### MPD
+## MPD
 * [MPD Documentation](http://www.musicpd.org/doc/user/)
 * ['mipod' (Node MPD client)](https://www.npmjs.com/package/mipod)
 * ['mpd' (Node MPD client)](https://www.npmjs.com/package/mpd)
 
-### Libgroove
+## Libgroove
 * [Libgroove Repo](https://github.com/andrewrk/libgroove)
 * [Libav Supported File Formats](http://www.libav.org/general.html#Supported-File-Formats-and-Codecs)
 * [Libgroove Bindings for Node](https://www.npmjs.com/package/groove)
 
-### Spop
+## Spop
 * [Spop Repo](https://github.com/Schnouki/spop)
 * [Libspotify](https://developer.spotify.com/technologies/libspotify/)
 
-### Node / Javascript
+## Node / Javascript
 * [Official Node API Reference](http://nodejs.org/api/)
 * [Official Javascript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [Node School](http://nodeschool.io/)
@@ -29,15 +29,15 @@
     * [Node Modules and npm](http://book.mixu.net/node/ch8.html)
     * [Objects and Classes](http://book.mixu.net/node/ch6.html)
 
-### Web Development
+## Web Development
 * [Can I Use (Browser compatibility chart)](http://caniuse.com/)
 * [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 
-### Typescript
+## Typescript
 * [Beginner's Tutorial](http://www.typescriptlang.org/Tutorial)
 * [Usage Handbook](http://www.typescriptlang.org/Handbook)
 
-### Other
+## Other
 * [Resampler Comparison (Volumio 1.X sets MPD to use "Secret Rabbit Code")](http://src.infinitewave.ca/)
 * [MPD Resampler Configuration](http://www.musicpd.org/doc/user/resampler_plugins.html)
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
