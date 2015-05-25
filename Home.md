@@ -6,5 +6,5 @@ This repo will contain the new version of Volumio system rewritten in Node.js.
 
 ![](http://lightflo.ws/volumio/VolumioArchitecture5.png)
 
-Items in green will be part of the Volumio package.
+Items in green will be part of this repo.
 
