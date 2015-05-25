@@ -1,29 +1,10 @@
-# Volumio WebUI NODE
+# Volumio 2
 
-This repo will contain the new version of Volumio WebUI in NODE JS. 
+This repo will contain the new version of Volumio system rewritten in Node.js. 
 
 ## Architecture Overview
 
-![](http://lightflo.ws/images/VolumioArchitecture3.png)
+![](http://lightflo.ws/volumio/VolumioArchitecture4.png)
 
 Items in green will be part of the Volumio package.
-See [Architecture Ovierview Thread on Volumio Forum](http://volumio.org/forum/dedicated-volumio-database-and-play-queue-t1855-10.html)
-
-## Current Development 
-
-(see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
-
-* Volumio core Architecture
-* WebUI & Third Client Abstraction Layer
-* Main Playback Functions
-
-## TODO LIST 
-
-(see [https://github.com/volumio/WebUI-NODE/commits/master#boards](Task Tracker) )
-
-* DB Management (playback queue, file db, settings db, engine db)
-* Settings Management (write conf files, network interfaces, NAS mounts)
-* NodeJS trigger of system events\daemons, optimizations 
-* RootFS system based on Debian Jessie
-* Frontend development (port current WebUI or rewrite from scratch?)
 
