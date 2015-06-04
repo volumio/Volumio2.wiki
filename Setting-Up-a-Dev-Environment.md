@@ -19,15 +19,15 @@ You have here 2 options:
 - On MacOsX: connect via SAMBA by using 'the connect to server' function of Finder. Just use this syntax : smb://VOLUMIOIP
 - On Linux: mount the SAMBA share of Volumio, as above.
 
-2. Use SFTP with any compatible IDE. Some IDE allow to work on remote files mounted via SFTP (active by default on Volumio). 
-These are the required connection parameters:
-IP: Volumio's IP
-PORT: 22
-AUTHENTICATION: password
-USER: root
-PASSWORD: VOLUMIO
-PROJECT FOLDER: /volumio/
+2. Use SFTP with any compatible IDE. Some IDE allow to work on remote files mounted via SFTP (active by default on Volumio).
 
+These are the required connection parameters:
+- IP: Volumio's IP
+- PORT: 22
+- AUTHENTICATION: password
+- USER: root
+- PASSWORD: volumio
+- PROJECT FOLDER: /volumio/
 
 ## Update and Prepare DEV Folders
 
