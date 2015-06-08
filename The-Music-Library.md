@@ -1,0 +1,3 @@
+The music library system in Volumio 2 has two parts:
+* Each service controller contains a flat array of all tracks in its service (tracklist). This tracklist can be scanned from the local filesystem or compiled from the online music service. Each entry contains things like URI, title, artist, etc.
+* The Volumio music library is a data structure which contains entries for each genre, artist, album, track, etc. An entry for an album, for example, contains database links to its corresponding artists, tracks, etc. This allows for browsing of the music library.
