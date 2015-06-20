@@ -45,4 +45,5 @@
 * [SOX](http://sox.sourceforge.net/Main/HomePage)
 * [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
 * [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
+* [Explanation of buffer size, fragment size, and buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
 * [Oversampling Interpolating DACs](http://www.analog.com/media/cn/training-seminars/tutorials/MT-017.pdf)
