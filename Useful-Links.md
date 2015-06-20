@@ -9,7 +9,8 @@
 * [Another tutorial on ALSA programming](http://www.linuxjournal.com/article/6735?page=0,1)
 * [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
 * [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
-* [Explanation of buffer size, fragment size, and buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
+* [Explanation of ALSA buffer, fragment size, period size](http://www.alsa-project.org/main/index.php/FramesPeriods)
+* [Preventing buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
 
 ## MPD
 * [MPD Documentation](http://www.musicpd.org/doc/user/)
