@@ -4,8 +4,9 @@
 
 ## ALSA and other System Audio APIs
 * [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
-* [Introduction to writing an ALSA program](http://equalarea.com/paul/alsa-audio.html)
-* [Another primer to ALSA programming](http://www.linuxjournal.com/article/6735?page=0,1)
+* [ALSA Basics and Configuration] (http://www.volkerschatz.com/noise/alsa.html)
+* [Tutorial on writing an ALSA program](http://equalarea.com/paul/alsa-audio.html)
+* [Another tutorial on ALSA programming](http://www.linuxjournal.com/article/6735?page=0,1)
 * [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
 * [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
 * [Explanation of buffer size, fragment size, and buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
