@@ -2,7 +2,7 @@
 * [Volumio 2 Repo](https://github.com/volumio/Volumio2)
 * [Volumio 1 WebUI Repo](https://github.com/volumio/Volumio-WebUI)
 
-## ALSA and other System Audio APIs
+## ALSA
 * [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
 * [ALSA Basics and Configuration] (http://www.volkerschatz.com/noise/alsa.html)
 * [Tutorial on writing an ALSA program](http://equalarea.com/paul/alsa-audio.html)
