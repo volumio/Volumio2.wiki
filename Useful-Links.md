@@ -52,3 +52,5 @@
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
 * [SOX](http://sox.sourceforge.net/Main/HomePage)
 * [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
+* [Nodeplayer - A modular in-browser streaming player](https://github.com/FruitieX/nodeplayer)
+* [Tomahawk - A modular desktop streaming player](https://www.tomahawk-player.org/)
