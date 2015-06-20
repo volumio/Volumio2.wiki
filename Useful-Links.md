@@ -38,6 +38,7 @@
 * [Usage Handbook](http://www.typescriptlang.org/Handbook)
 
 ## Other
+* [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
 * [Resampler Comparison (Volumio 1.X sets MPD to use "Secret Rabbit Code")](http://src.infinitewave.ca/)
 * [MPD Resampler Configuration](http://www.musicpd.org/doc/user/resampler_plugins.html)
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
