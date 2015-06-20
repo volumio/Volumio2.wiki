@@ -2,6 +2,13 @@
 * [Volumio 2 Repo](https://github.com/volumio/Volumio2)
 * [Volumio 1 WebUI Repo](https://github.com/volumio/Volumio-WebUI)
 
+## ALSA and other System Audio APIs
+* [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
+* [Introduction to writing an ALSA program](http://equalarea.com/paul/alsa-audio.html)
+* [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
+* [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
+* [Explanation of buffer size, fragment size, and buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
+
 ## MPD
 * [MPD Documentation](http://www.musicpd.org/doc/user/)
 * ['mipod' (Node MPD client)](https://www.npmjs.com/package/mipod)
@@ -38,12 +45,8 @@
 * [Usage Handbook](http://www.typescriptlang.org/Handbook)
 
 ## Other
-* [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
 * [Resampler Comparison (Volumio 1.X sets MPD to use "Secret Rabbit Code")](http://src.infinitewave.ca/)
 * [MPD Resampler Configuration](http://www.musicpd.org/doc/user/resampler_plugins.html)
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
 * [SOX](http://sox.sourceforge.net/Main/HomePage)
-* [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
-* [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
-* [Explanation of buffer size, fragment size, and buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
 * [Oversampling Interpolating DACs](http://www.analog.com/media/cn/training-seminars/tutorials/MT-017.pdf)
