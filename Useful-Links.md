@@ -7,8 +7,6 @@
 * [ALSA Basics and Configuration] (http://www.volkerschatz.com/noise/alsa.html)
 * [Tutorial on writing an ALSA program](http://equalarea.com/paul/alsa-audio.html)
 * [Another tutorial on ALSA programming](http://www.linuxjournal.com/article/6735?page=0,1)
-* [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
-* [Solving '(snd_pcm_recover) underrun occurred'](https://bbs.archlinux.org/viewtopic.php?id=185736)
 * [Explanation of ALSA buffer, fragment size, period size](http://www.alsa-project.org/main/index.php/FramesPeriods)
 * [Preventing buffer underruns](http://0pointer.de/blog/projects/pulse-glitch-free.html)
 
@@ -48,8 +46,9 @@
 * [Usage Handbook](http://www.typescriptlang.org/Handbook)
 
 ## Other
+* [Oversampling Interpolating DACs](http://www.analog.com/media/cn/training-seminars/tutorials/MT-017.pdf)
 * [Resampler Comparison (Volumio 1.X sets MPD to use "Secret Rabbit Code")](http://src.infinitewave.ca/)
 * [MPD Resampler Configuration](http://www.musicpd.org/doc/user/resampler_plugins.html)
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
 * [SOX](http://sox.sourceforge.net/Main/HomePage)
-* [Oversampling Interpolating DACs](http://www.analog.com/media/cn/training-seminars/tutorials/MT-017.pdf)
+* [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
