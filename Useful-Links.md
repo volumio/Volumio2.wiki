@@ -1,7 +1,3 @@
-## Volumio
-* [Volumio 2 Repo](https://github.com/volumio/Volumio2)
-* [Volumio 1 WebUI Repo](https://github.com/volumio/Volumio-WebUI)
-
 ## ALSA
 * [Introduction to Linux Audio] (http://tuxradar.com/content/how-it-works-linux-audio-explained)
 * [ALSA Basics and Configuration] (http://www.volkerschatz.com/noise/alsa.html)
@@ -52,5 +48,7 @@
 * [MPD Resampler Config (wiki)](http://mpd.wikia.com/wiki/Tuning)
 * [SOX](http://sox.sourceforge.net/Main/HomePage)
 * [PulseAudio Wiki](https://wiki.archlinux.org/index.php/PulseAudio)
-* [Nodeplayer - A modular in-browser streaming player](https://github.com/FruitieX/nodeplayer)
-* [Tomahawk - A modular desktop streaming player](https://www.tomahawk-player.org/)
+* [Nodeplayer - A modular in-browser player](https://github.com/FruitieX/nodeplayer)
+* [Tomahawk - A modular desktop player](https://www.tomahawk-player.org/)
+* [Rune Audio - A similar embedded headless player](https://github.com/RuneAudio/RuneUI)
+* [Archphile - Yet another embedded headless player](http://archphile.org/)
