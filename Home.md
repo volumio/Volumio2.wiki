@@ -3,12 +3,12 @@
 There are two halves of this project on the server side: Volumio OS and the Volumio Core. The Volumio OS is a customized Debian Jessie distribution and ecosystem of software packages which serves as the framework for the system. The Volumio Core is a serverside application (written in Javascript) which runs the music player, music library, and other functions.
 
 ## Frameworks Used
-* Node.js as the serverside application framework
-* Socket.io for websocket communication
-* Express as the HTTP webserver for the Volumio WebUI
-* Angular as the WebUI framework
-* LevelDB as the persistent database system
-* Kew to run the promise-based asynchronous execution of code (click here to learn what a promise is)
+* [Node.js](https://nodejs.org/) as the serverside application framework
+* [Socket.io](http://socket.io/) for websocket communication
+* [Express](http://expressjs.com/) as the HTTP webserver for the Volumio WebUI
+* [Angular](https://angularjs.org/) as the WebUI framework
+* [LevelDB](http://leveldb.org/) as the persistent database system
+* [Kew](https://github.com/Medium/kew) to run the promise-based asynchronous execution of code (click [here](https://github.com/kriskowal/q/wiki/General-Promise-Resources) to learn what a promise is)
 
 ## Architecture Overview
 
