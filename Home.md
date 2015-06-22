@@ -12,7 +12,7 @@ There are two halves of this project on the server side: Volumio OS and the Volu
 
 ## Architecture Overview
 
-<img src="http://lightflo.ws/volumio/VolumioArchitecture7.png" width="600">
+<img src="http://lightflo.ws/volumio/VolumioArchitecture8.png" width="600">
 
 Volumio Core has an MVC-like architecture which breaks the player functionality into modules. The modules are organized by function: clients, interfaces, core, controllers, services, and output. 
 
