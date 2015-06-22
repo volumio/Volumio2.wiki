@@ -2,14 +2,6 @@
 
 There are two halves of this project on the server side: Volumio OS and the Volumio Core. The Volumio OS is a customized Debian Jessie distribution and ecosystem of software packages which serves as the framework for the system. The Volumio Core is a serverside application (written in Javascript) which runs the music player, music library, and other functions.
 
-## Technologies Used
-* [Node.js](https://nodejs.org/) as the serverside application framework
-* [Socket.io](http://socket.io/) for websocket communication
-* [Express](http://expressjs.com/) as the HTTP webserver for the Volumio WebUI
-* [Angular](https://angularjs.org/) as the WebUI framework
-* [LevelDB](http://leveldb.org/) as the persistent database system
-* [Kew](https://github.com/Medium/kew) to run the promise-based asynchronous execution of code (click [here](https://github.com/kriskowal/q/wiki/General-Promise-Resources) to learn what a promise is)
-
 ## Architecture Overview
 
 <img src="http://lightflo.ws/volumio/VolumioArchitecture8.png" width="600">
@@ -33,3 +25,11 @@ The music services are music player daemons or interfaces to online music source
 
 ### Output Stack
 The audio output stack is comprised of system-level controllers and other handlers. Under the most basic setup, this only requires ALSA, the system-level interface to your DAC. There is also the option to add SOX into the stack, which would allow for manipulation of audio data. One of the requests we often hear is for multi-room streaming and other output device selection options. Those features would probably go in this output stack somewhere. Currently, I'm still hazy on how this might work, so anyone feel free to jump in with advice!
+
+## Technologies Used
+* [Node.js](https://nodejs.org/) as the serverside application framework
+* [Socket.io](http://socket.io/) for websocket communication
+* [Express](http://expressjs.com/) as the HTTP webserver for the Volumio WebUI
+* [Angular](https://angularjs.org/) as the WebUI framework
+* [LevelDB](http://leveldb.org/) as the persistent database system
+* [Kew](https://github.com/Medium/kew) to run the promise-based asynchronous execution of code (click [here](https://github.com/kriskowal/q/wiki/General-Promise-Resources) to learn what a promise is)
