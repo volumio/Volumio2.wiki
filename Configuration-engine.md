@@ -12,11 +12,11 @@ If a controller has its own folder, the json config file will be placed in the s
 
 Each item is described as follows:
 
-    "KEY":{
-        "value":"VALUE",
-        "type":"[boolean|int|string|password|page|section]",
-        "label":"Blah blah"
-        }
+      "KEY":{
+          "value":"VALUE",
+          "type":"[boolean|int|string|password|page|section]",
+          "label":"Blah blah"
+          }
 
 where:
 
@@ -32,62 +32,62 @@ where:
 
 
 (Example for Wired Network Config File) 
-``
-var wirednetworkconf = convict({
-  dhcp: {
-    doc: "DHCP Configuration",
-    format: ["dhcp", "static"],
-    default: "dhcp",
-    value: "dhcp"
-  },
-  ip: {
-    doc: "Static IP Address ",
-    format: "ipaddress",
-    default: "null",
-    value: "IP_ADDRESS",
-  },
-  netmask: {
-    doc: "Netmask",
-    format: "ipaddress",
-    default: 255.255.255.0,
-    value: "255.255.255.0"
-  },
-  gateway: {
-    doc: "Gateway",
-    format: "ipaddress",
-    default: "null",
-    value: " "
-  }
-});
-``
+
+     var wirednetworkconf = convict({
+      dhcp: {
+        doc: "DHCP Configuration",
+        format: ["dhcp", "static"],
+       default: "dhcp",
+        value: "dhcp"
+       },
+       ip: {
+        doc: "Static IP Address ",
+        format: "ipaddress",
+        default: "null",
+         value: "IP_ADDRESS",
+      },
+        netmask: {
+         doc: "Netmask",
+         format: "ipaddress",
+         default: 255.255.255.0,
+         value: "255.255.255.0"
+       },
+       gateway: {
+        doc: "Gateway",
+        format: "ipaddress",
+        default: "null",
+        value: " "
+        }
+      });
+
 Another example is SPOP's config file , the spotify daemon:
 
-var spopconf = convict({
-  spotify_username: {
-    doc: "Spotify Username",
-    format: ["*"],
-    default: "null",
-    env: " "
-  },
-  spotify_username: {
-    doc: "Spotify Username",
-    format: "*",
-    default: "null",
-    env: " ",
-  },
-  high_bitrate: {
-    doc: "Prefer High Bitrate Streams",
-    format: ["true", "false"],
-    default: "true",
-    env: "true"
-  },
-  enabled: {
-    doc: "Enable Spotify Service",
-    format: "*",
-    default: "false",
-    env: "false"
-  },
-});
+        var spopconf = convict({
+        spotify_username: {
+         doc: "Spotify Username",
+         format: ["*"],
+        default: "null",
+         env: " "
+       },
+        spotify_username: {
+        doc: "Spotify Username",
+         format: "*",
+        default: "null",
+        env: " ",
+      },
+       high_bitrate: {
+        doc: "Prefer High Bitrate Streams",
+        format: ["true", "false"],
+        default: "true",
+        env: "true"
+       },
+       enabled: {
+         doc: "Enable Spotify Service",
+         format: "*",
+         default: "false",
+         env: "false"
+       },
+     });
 
 
 
@@ -144,7 +144,7 @@ The elements are used just to manipulate the configuration in the most appropria
 Those configurations fields can be nested, and with DOM style element included, will represent a "skeleton" for the UI frontend to wrap and build accordingly.
 As a mere example, let's see how Wireless Configuration Page will look like (this is the emitted object via socket.io to the backend) : 
 
-"networkpage":{
+    "networkpage":{
         "title":"Network Settings"
           "section":{
                 "title":"Wired Networking",
@@ -184,8 +184,7 @@ Items can be linked in a tree hierarchy. To do this the attribute children is sp
                             "type":"dropdown",
                             "value":"true",
                             "format":["true","false"],
-                            "display_format":["Automatic (DHCP)","Static"],
-TO DISCUSS: To send only the display_format and let the backend handle this, or include both and send back only the changed value? 
+                            "display_format":["Automatic (DHCP)","Static"],//TO DISCUSS: To send only the display_format and let the backend handle this, or include both and send back only the changed value? 
                             "label":"DHCP Network Settings"
                             },
                                "children":{
@@ -216,8 +215,8 @@ TO DISCUSS: To send only the display_format and let the backend handle this, or 
             "wireless_section":{
                 "type":"section",
                 "label":"Wireless Network",
-....
+
                         },
                     }
-                }
+                    }
      
