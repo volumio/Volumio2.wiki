@@ -32,7 +32,7 @@ where:
 
 
 (Example for Wired Network Config File) 
-
+``
 var wirednetworkconf = convict({
   dhcp: {
     doc: "DHCP Configuration",
@@ -59,7 +59,7 @@ var wirednetworkconf = convict({
     value: " "
   }
 });
-
+``
 Another example is SPOP's config file , the spotify daemon:
 
 var spopconf = convict({
