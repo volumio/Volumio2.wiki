@@ -182,9 +182,9 @@ Items can be linked in a tree hierarchy. To do this the attribute children is sp
                 "children":{
                         "dhcp":{
                             "type":"dropdown",
-                            "value":"true",
+                            "current_value":"true",
                             "format":["true","false"],
-                            "display_format":["Automatic (DHCP)","Static"],//TO DISCUSS: To send only the display_format and let the backend handle this, or include both and send back only the changed value? 
+                            "display_format":[{true: Automatic (DHCP)},{false:Static}],
                             "label":"DHCP Network Settings"
                             },
                                "children":{
