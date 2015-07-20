@@ -181,11 +181,10 @@ Items can be linked in a tree hierarchy. To do this the attribute children is sp
                 "label":"Wired Network",
                 "children":{
                         "dhcp":{
-                            "type":"dropdown",
+                            "type":"select",
+                            "label":"DHCP Network Settings", 
                             "current_value":"true",
-                            "format":["true","false"],
-                            "display_format":[{true: Automatic (DHCP)},{false:Static}],
-                            "label":"DHCP Network Settings"
+                            "options":[{true: Automatic (DHCP)},{false:Static}],                           
                             },
                                "children":{
                                    "type":"hidden_section",
