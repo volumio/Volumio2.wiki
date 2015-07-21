@@ -14,7 +14,7 @@ Each item is described as follows:
 
       "KEY":{
           "value":"VALUE",
-          "type":"[boolean|int|string|password|page|section]",
+          "type":"[boolean|int|string|password|ipaddress|page|section|select]",
           "label":"Blah blah"
           }
 
