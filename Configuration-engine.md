@@ -187,9 +187,9 @@ Items can be linked in a tree hierarchy. To do this the attribute children is sp
                             "options":[{true: Automatic (DHCP)},{false:Static}],                           
                             },
                                "children":{
-                                   "type":"hidden_section",
+                                   "type":"section",
                                    "label":"Static IP Configuration",
-                                   "show_if":"false" //show if parent option is set to false :{               
+                                   "visibleif" "dhcp:false" //show if dhcp is set to false :{               
                                        "IP":{
                                        "type":"text_box",
                                        "value":" ",
