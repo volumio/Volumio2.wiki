@@ -134,8 +134,7 @@ ELEMENTS
 
 The elements are used just to manipulate the configuration in the most appropriate way. And their number will be finite. We're taking standard bootstrap naming and examples as reference, even if look and feel will be customized .
 
-- Dropdown
-- Dropdown with hidden fields (example: show username and password only when spotify is turned on)
+- Select
 - Input (text or string)
 - Save\Discard Bar
 - Progress Bar Selector 
@@ -176,7 +175,6 @@ Items can be linked in a tree hierarchy. To do this the attribute children is sp
         "type":"page",
         "label":"Network Configuration"
         "children":{
-            "wired_section":{
                 "type":"section",
                 "label":"Wired Network",
                 "children":{
