@@ -21,9 +21,9 @@ This way, we can define what event should be triggered when a particular message
 
 ## Events Documentation
 
-### Get Player State
+### Get Player State CHANGED
 
-    volumioGetState
+     GetState
 
 Reply:
        ` `{"status":"stop","position":0,"dynamictitle":null,"seek":0,"duration":0,"samplerate":null,"bitdepth":null,"channels":null,"volume":100,"mute":false,"service":null}`
@@ -44,7 +44,7 @@ Where
 
 ### Browse Music Library (TO BE PARTIALLY IMPLEMENTED)
 
-    volumioBrowseLibrary objBrowseParameters
+    BrowseLibrary objBrowseParameters CHANGED
 
 Where objBrowseParameters are the parameters we want to dig into. This returns the desired level in the music library along with navigation and pagination informations.
 
@@ -75,7 +75,7 @@ Where objBrowseParameters are the parameters we want to dig into. This returns t
 
 ### Get Music Library Available filters 
 
-     getBrowseFilters
+     getBrowseFilters CHANGED
 
 This returns available filters (browse by) 
 
@@ -98,7 +98,7 @@ This returns a list of available Music Sources
 
 ### Get Current Play Queue
 
-    volumioGetQueue
+    GetQueue CHANGED
 
 ### Remove Item from queue 
     volumioRemoveQueueItem N
@@ -107,7 +107,7 @@ where N is the track number in the queue, 0 for the first, 9 for the tenth and s
 
 ### Add Item to Queue
 
-    volumioAddQueueUids uids
+    AddQueueUids uids CHANGED
 
 where uids is the UID of the item we want to add 
 
@@ -118,13 +118,13 @@ where uids is the UID of the item we want to add
 Where VolumeInteger is a numeric (0-100) volume level
 
 
-### Simple Playback Commands 
+### Simple Playback Commands  CHANGED
 
-* **Play:** volumioPlay
-* **Pause:** volumioPause
-* **Stop:** volumioStop
-* **Previous:** volumioPrevious
-* **Next:** volumioNext
+* **Play:** Play
+* **Pause:** Pause
+* **Stop:** Stop
+* **Previous:** Previous
+* **Next:** Next
 * **Update Spotify Tracklist:** spopUpdateTracklist
-* **Rebuild Volumio Library:** volumioRebuildLibrary
+* **Rebuild Volumio Library:** RebuildLibrary
 
