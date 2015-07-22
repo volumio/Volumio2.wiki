@@ -119,10 +119,10 @@ Where VolumeInteger is a numeric (0-100) volume level
 
 To mute\unmute
    
-    volume MUTE
-    volume UNMUTE
+    volume mute
+    volume unmute
 
-When Volume is already muted, sending another MUTE emit will result in Volume being unmuted 
+When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
 
 
 ### Simple Playback Commands  CHANGED
