@@ -117,6 +117,13 @@ where uids is the UID of the item we want to add
 
 Where VolumeInteger is a numeric (0-100) volume level
 
+To mute\unmute
+   
+    volume MUTE
+    volume UNMUTE
+
+When Volume is already muted, sending another MUTE emit will result in Volume being unmuted 
+
 
 ### Simple Playback Commands  CHANGED
 
