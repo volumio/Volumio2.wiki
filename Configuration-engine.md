@@ -171,52 +171,49 @@ As a mere example, let's see how Wireless Configuration Page will look like (thi
 ##Linking items in a hierarchy
 Items can be linked in a tree hierarchy. To do this the attribute children is specified. Its value is an object containig subitems. Below an example:
 
-    "main": {
-            "type": "page",
-            "label": "Network Configuration",
-            "children": [
-                {
-                    "wired_network": {
-                        "type": "section",
-                        "label": "Wired Network",
-                        "children": [
-                            {
-                                "dhcp": {
-                                    "type": "select",
-                                    "label": "DHCP Network Settings",
-                                    "value": "true",
-                                    "options": [{ true: Automatic(DHCP)}, {false: Static}],
-                                    "static_ip_section": {
-                                        "type": "section",
-                                        "label": "Static IP Configuration",
-                                        "children": {
-                                            "IP": {
-                                                "type": "ipaddress",
-                                                "value": "",
-                                                "label": "IP"
-                                            },
-                                            "netmask": {
-                                                "type": "ipaddress",
-                                                "value": "",
-                                                "label": "Netmask"
-                                            },
-                                            "gateway": {
-                                                "type": "ipaddress",
-                                                "value": "",
-                                                "label": "Gateway"
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        ]
+    "main":{
+        "type":"page",
+        "label":"Network Configuration"
+        "children":{
+                "type":"section",
+                "label":"Wired Network",
+                "children":{
+                        "dhcp":{
+                            "type":"select",
+                            "label":"DHCP Network Settings", 
+                            "current_value":"true",
+                            "options":[{true: Automatic (DHCP)},{false:Static}],                           
+                            },
+                               "children":{
+                                   "type":"section",
+                                   "label":"Static IP Configuration",
+                                   "visibleif" "dhcp:false" //show if dhcp is set to false :{               
+                                       "IP":{
+                                       "type":"text_box",
+                                       "value":" ",
+                                       "format":ipaddress,
+                                       "label":"IP"
+                                      },
+                                       "netmask":{
+                                       "type":"text_box",
+                                       "value":" ",
+                                       "format":ipaddress,
+                                       "label":"Netmask"
+                                      },
+                                       "gateway":{
+                                       "type":"text_box",
+                                       "value":" ",
+                                       "format":ipaddress,
+                                       "label":"Gateway"
+                                      },
+                              }
                     }
                 },
-                {
-                    "wireless_network": {
-                        "type": "section",
-                        "label": "Wireless Network",
+            "wireless_section":{
+                "type":"section",
+                "label":"Wireless Network",
+
+                        },
                     }
-                }]
-    }
+                    }
      
