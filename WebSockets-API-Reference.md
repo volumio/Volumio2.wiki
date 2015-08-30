@@ -53,14 +53,38 @@ Where
 * **status** is the status of the player
 * **position** is the position in the play queue of current playing track (if any)
 * **dynamictitle** is the title
-* **seek** is track's current elapsed play time
-* **duration** track's duration
 * **samplerate** current samplerate
 * **bitdepth** bitdepth
 * **channels** mono or stereo
 * **volume** current Volume
 * **mute** if true, Volumio is muted
 * **service** current playback service (mpd, spop...)
+
+```
+GetSeek
+```
+
+Reply:
+```json
+{
+  "seek": 0,
+  "duration": 0,
+}
+```
+
+```
+GetTrackInfo
+```
+
+Reply:
+```json
+{
+  "artist": artist,
+  "title": title,
+  "album": album
+}
+```
+
 
 ### Browse Music Library (TO BE PARTIALLY IMPLEMENTED)
 
@@ -77,9 +101,6 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
     prev: {
       uri: ''
     },
-    next: {
-      uri: ''
-    },
     pagination: {
       currentPage: 1,
       totItems: 20,
@@ -87,13 +108,28 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
       totPages: 2,
     },
     list: [
-      {track: 'track a', artist: 'artist a', uri: 'uri'},
-      {track: 'track b', artist: 'artist b', uri: 'uri'},
-      {track: 'track c', artist: 'artist c', uri: 'uri'}
+      {type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'fa-song' uri: 'uri'},
+      {type: 'folder',  title: 'folder a', icon: 'fa-folder' uri: 'uri'},
+      {type: 'folder',  title: 'folder b', image: '//ip/image' uri: 'uri2'},
+      {type: 'playlist',  title: 'playlist', icon: 'fa-playlist' uri: 'uri4'}
     ]
   }
 }
 ```
+
+The browsable items can be;
+
+- Track
+- Folder (can also be a category)
+- Playlist
+
+Their parameters are: 
+
+- Type: track, folder, category
+- Title: If this is a song: title, if folder or category is their name.
+- Artist and Album: used only if the type is song
+- Icon or image: Select the icon to display (naming of [Font-Awesome](https://fortawesome.github.io/Font-Awesome/icons/) ) , or image (URL served by Volumio Backend or external service) 
+- Uri: Uri
 
 ### Get Music Library Available filters 
 
