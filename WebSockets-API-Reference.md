@@ -37,8 +37,6 @@ Reply:
   "status": "stop",
   "position": 0,
   "dynamictitle": null,
-  "seek": 0,
-  "duration": 0,
   "samplerate": null,
   "bitdepth": null,
   "channels": null,
@@ -71,6 +69,10 @@ Reply:
   "duration": 0,
 }
 ```
+
+Where seek is the elapsed time (rounded to seconds), and duration is the duration of the current track. If duration is null, then it means that a stream is being played. 
+This object is updated only by the backend once the status changes, from now on the FrontEnd should update the time autonomously.
+
 
 ```
 GetTrackInfo
@@ -201,6 +203,17 @@ volume unmute
 
 When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
 
+
+### Playlist handling
+
+```
+createplaylist nameplaylist
+deleteplaylist nameplaylist 
+addtoplaylist uri
+removefromplaylist uri
+play uri
+enqueue uri
+```
 
 ### Simple Playback Commands  CHANGED
 
