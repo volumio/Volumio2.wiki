@@ -103,12 +103,6 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
     prev: {
       uri: ''
     },
-    pagination: {
-      currentPage: 1,
-      totItems: 20,
-      itemsPerPage: 10,
-      totPages: 2,
-    },
     list: [
       {type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'fa-song' uri: 'uri'},
       {type: 'folder',  title: 'folder a', icon: 'fa-folder' uri: 'uri'},
