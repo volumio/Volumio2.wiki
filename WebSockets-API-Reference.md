@@ -81,9 +81,10 @@ GetTrackInfo
 Reply:
 ```json
 {
-  "artist": artist,
-  "title": title,
-  "album": album
+  "artist": "artist",
+  "title": "title",
+  "album": "album",
+  "albumart":"http://img2-ak.lst.fm/i/u/174s/2ce29f74a6f54b8791e5fdacc2ba36f5.png"
 }
 ```
 
