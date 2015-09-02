@@ -104,10 +104,10 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
       uri: ''
     },
     list: [
-      {type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'fa-song' uri: 'uri'},
-      {type: 'folder',  title: 'folder a', icon: 'fa-folder' uri: 'uri'},
+      {type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'music' uri: 'uri'},
+      {type: 'folder',  title: 'folder a', icon: 'folder-open-o' uri: 'uri'},
       {type: 'folder',  title: 'folder b', image: '//ip/image' uri: 'uri2'},
-      {type: 'playlist',  title: 'playlist', icon: 'fa-playlist' uri: 'uri4'}
+      {type: 'playlist',  title: 'playlist', icon: 'bars' uri: 'uri4'}
     ]
   }
 }
