@@ -48,6 +48,8 @@ where:
 * **method** is a string containing the name of the method to be executed.
 * **data** is a complex value (can be a string or a  Json) and is passed as is to the method.
 
+**IMPORTANT:** There should be no "-" in this call, due to FE parsing method (it converts / to -). So plugins and functions should not contain "-".
+
 Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
 
 ### Get Player State CHANGED
