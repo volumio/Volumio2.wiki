@@ -120,7 +120,7 @@ Reply:
 
 
 ```
-BrowseLibrary objBrowseParameters CHANGED
+browseLibrary objBrowseParameters CHANGED
 ```
 
 Where `objBrowseParameters` are the parameters we want to dig into. This returns the desired level in the music library along with navigation and pagination informations.
@@ -132,7 +132,7 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
       uri: ''
     },
     list: [
-      {type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'music' uri: 'uri'},
+      {service: 'mpd', type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'music' uri: 'uri'},
       {type: 'folder',  title: 'folder a', icon: 'folder-open-o' uri: 'uri'},
       {type: 'folder',  title: 'folder b', image: '//ip/image' uri: 'uri2'},
       {type: 'playlist',  title: 'playlist', icon: 'bars' uri: 'uri4'}
