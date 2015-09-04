@@ -195,7 +195,7 @@ GetQueue CHANGED
 ### Remove Item from queue 
 
 ```
-removeQueueItem N
+removeFromQueue N
 ```
 
 where `N` is the track number in the queue, 0 for the first, 9 for the tenth and so on 
@@ -203,7 +203,7 @@ where `N` is the track number in the queue, 0 for the first, 9 for the tenth and
 ### Add Item to Queue
 
 ```
-addQueueUri uri
+addToQueue {'uri:uri'}
 ```
 
 where `uri` is the uri of the item we want to add 
