@@ -203,7 +203,7 @@ where `N` is the track number in the queue, 0 for the first, 9 for the tenth and
 ### Add Item to Queue
 
 ```
-AddQueueUids uids CHANGED
+addQueue {service: 'mpd', uri: 'uri'}
 ```
 
 where `uids` is the UID of the item we want to add 
