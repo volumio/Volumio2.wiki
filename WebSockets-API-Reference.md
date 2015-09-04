@@ -229,12 +229,12 @@ When Volume is already muted, sending another "mute" emit will result in Volume 
 ### Playlist handling
 
 ```
-createplaylist nameplaylist
-deleteplaylist nameplaylist 
-addtoplaylist uri
-removefromplaylist uri
-play uri
-enqueue uri
+createPlaylist nameplaylist (creates a new playlist)
+deletePlaylist nameplaylist  (deletes a playlist)
+addToPlaylist uri (adds files, folder or playlist to playlist)
+removeFromPlaylist uri (removes uri from playlist)
+playPlaylist uriplaylist (clear the queue, adds the playlist and play)
+enqueue uriplaylist
 ```
 
 ### Simple Playback Commands  CHANGED
