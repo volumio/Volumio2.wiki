@@ -27,40 +27,13 @@ connWebSocket.on('bringmepizza', function () {
 
 ### Basic Playback Commands 
 
-* **Play:** Play
-* **Pause:** Pause
-* **Stop:** Stop
-* **Previous:** Previous
-* **Next:** Next
-* **Update Spotify Tracklist:** spopUpdateTracklist
-* **Rebuild Volumio Library:** RebuildLibrary
+**Play:** play
+**Pause:** pause
+**Stop:** stop
+**Previous:** previous
+**Next:** next
+**Seek** seek N (N is the time in seconds that the playback will keep)
 
-### CallMethod on Plugin
-
-Each method of a plugin can be execute through a websocket call. As of now there's no ACL or any security feature but thi s will change in the future. To execute a method the following socket.io command shall be issued:
-
-```
-callMethod
-```
-
-The payload shall be a json with the following structure:
-```json
-   {
-    "endpoint":"category/name",
-    "method":"methodName",
-    "data": {}
-   }
-```
-
-where:
-
-* **endpoint** is a string used to target the plugin. Its structure is a linux path like string containing the plugin category, a slash and the plugin name. An example: endpoint:'music_service/spop'.
-* **method** is a string containing the name of the method to be executed.
-* **data** is a complex value (can be a string or a  Json) and is passed as is to the method.
-
-**IMPORTANT:** There should be no "-" in this call, due to FE parsing method (it converts / to -). So plugins and functions should not contain "-".
-
-Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
 
 ### Get Player State
 
@@ -388,3 +361,33 @@ Output:
 ```
 
 The reason field is set only if success is false
+
+
+
+### CallMethod on Plugin
+
+Each method of a plugin can be execute through a websocket call. As of now there's no ACL or any security feature but thi s will change in the future. To execute a method the following socket.io command shall be issued:
+
+```
+callMethod
+```
+
+The payload shall be a json with the following structure:
+```json
+   {
+    "endpoint":"category/name",
+    "method":"methodName",
+    "data": {}
+   }
+```
+
+where:
+
+* **endpoint** is a string used to target the plugin. Its structure is a linux path like string containing the plugin category, a slash and the plugin name. An example: endpoint:'music_service/spop'.
+* **method** is a string containing the name of the method to be executed.
+* **data** is a complex value (can be a string or a  Json) and is passed as is to the method.
+
+**IMPORTANT:** There should be no "-" in this call, due to FE parsing method (it converts / to -). So plugins and functions should not contain "-".
+
+Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
+
