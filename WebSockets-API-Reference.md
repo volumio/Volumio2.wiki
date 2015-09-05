@@ -43,9 +43,9 @@ GetState
 
 Reply:
 ```json
-{"status":play,
-"position":0,
-"title":Macaco,
+{"status":"play",
+"position":"0",
+"title":"Macaco",
 "artist":Paolo Conte,
 "album":Paolo Conte,
 "albumart":http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png,
