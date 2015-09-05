@@ -229,25 +229,153 @@ When Volume is already muted, sending another "mute" emit will result in Volume 
 ### Playlist handling
 
 ```
-createPlaylist nameplaylist (creates a new playlist)
-deletePlaylist nameplaylist  (deletes a playlist)
-addToPlaylist uri (adds files, folder or playlist to playlist)
-removeFromPlaylist uri (removes uri from playlist)
-playPlaylist uriplaylist (clear the queue, adds the playlist and play)
-enqueue uriplaylist
+createPlaylist
+deletePlaylist
+addToPlaylist
+removeFromPlaylist 
+playPlaylist
+enqueue
 ```
 
 #### createPlaylist
 
 This method creates a new playlist
 
-Input parameter:
+Input:
 
 ```json
    {
     "name":"myplaylist"
    }
 ```
+
+Output:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
+
+#### deletePlaylist
+
+This method deletes a playlist
+
+Input:
+
+```json
+   {
+    "name":"myplaylist"
+   }
+```
+
+Output:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
+
+#### addToPlaylist
+
+This method adds a song to an existing playlist
+
+Input:
+
+```json
+   {
+    "name":"my playlist",
+    "uri":"USB/..."
+   }
+```
+
+Output:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
+
+#### removeFromPlaylist
+
+This method removes all occurrences of a song from an existing playlist
+
+Input:
+
+```json
+   {
+    "name":"my playlist",
+    "uri":"USB/..."
+   }
+```
+
+Output:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
+
+#### playPlaylist
+
+This method clears the queue, adds the playlist and play
+
+Input:
+
+```json
+   {
+    "name":"my playlist"
+   }
+```
+
+Output:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
+
+#### enqueue
+
+This method enqueue all songs of a playlist
+
+Input:
+
+```json
+   {
+    "name":"my playlist"
+   }
+```
+
+Response:
+
+```json
+   {
+    "success":true|false
+    "reason":"failure details"
+   }
+```
+
+The reason field is set only if success is false
 
 
 ### Simple Playback Commands  CHANGED
