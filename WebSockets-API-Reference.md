@@ -25,6 +25,16 @@ connWebSocket.on('bringmepizza', function () {
 
 ## Events Documentation
 
+### Basic Playback Commands 
+
+* **Play:** Play
+* **Pause:** Pause
+* **Stop:** Stop
+* **Previous:** Previous
+* **Next:** Next
+* **Update Spotify Tracklist:** spopUpdateTracklist
+* **Rebuild Volumio Library:** RebuildLibrary
+
 ### CallMethod on Plugin
 
 Each method of a plugin can be execute through a websocket call. As of now there's no ACL or any security feature but thi s will change in the future. To execute a method the following socket.io command shall be issued:
@@ -52,7 +62,7 @@ where:
 
 Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
 
-### Get Player State CHANGED
+### Get Player State
 
 ```
 GetState
@@ -61,15 +71,20 @@ GetState
 Reply:
 ```json
 {
-  "status": "stop",
-  "position": 0,
-  "dynamictitle": null,
-  "samplerate": null,
-  "bitdepth": null,
-  "channels": null,
-  "volume": 100,
-  "mute": false,
-  "service": null
+{"status":play,
+"position":0,
+"title":Macaco,
+"artist":Paolo Conte,
+"album":Paolo Conte,
+"albumart":http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png,
+"seek":25390,
+"duration":146,
+"samplerate":44100,
+"bitdepth":16,
+"channels":2,
+"volume":100,
+"mute":false,
+"service":mpd}
 }
 ```
 
@@ -77,7 +92,12 @@ Where
 
 * **status** is the status of the player
 * **position** is the position in the play queue of current playing track (if any)
-* **dynamictitle** is the title
+* **title** is the item's title
+* **artist** is the item's artist
+* **album** is the item's album
+* **albumart** the URL of AlbumArt (via last.fm APIs)
+* **seek** is the item's current elapsed time
+* **duration** is the item's duration, if any
 * **samplerate** current samplerate
 * **bitdepth** bitdepth
 * **channels** mono or stereo
@@ -85,42 +105,11 @@ Where
 * **mute** if true, Volumio is muted
 * **service** current playback service (mpd, spop...)
 
-```
-GetSeek
-```
 
-Reply:
-```json
-{
-  "seek": 0,
-  "duration": 0,
-}
-```
-
-Where seek is the elapsed time (rounded to seconds), and duration is the duration of the current track. If duration is null, then it means that a stream is being played. 
-This object is updated only by the backend once the status changes, from now on the FrontEnd should update the time autonomously.
-
+### Browse Music Library 
 
 ```
-GetTrackInfo
-```
-
-Reply:
-```json
-{
-  "artist": "artist",
-  "title": "title",
-  "album": "album",
-  "albumart":"http://img2-ak.lst.fm/i/u/174s/2ce29f74a6f54b8791e5fdacc2ba36f5.png"
-}
-```
-
-
-### Browse Music Library (TO BE PARTIALLY IMPLEMENTED)
-
-
-```
-browseLibrary objBrowseParameters CHANGED
+browseLibrary objBrowseParameters 
 ```
 
 Where `objBrowseParameters` are the parameters we want to dig into. This returns the desired level in the music library along with navigation and pagination informations.
@@ -158,7 +147,7 @@ Their parameters are:
 ### Get Music Library Available filters 
 
 ```
-getBrowseFilters CHANGED
+getBrowseFilters 
 ```
 
 This returns available filters (browse by) 
@@ -189,8 +178,9 @@ This returns a list of available Music Sources
 ### Get Current Play Queue
 
 ```
-GetQueue CHANGED
+GetQueue 
 ```
+
 
 ### Remove Item from queue 
 
@@ -377,13 +367,3 @@ Output:
 
 The reason field is set only if success is false
 
-
-### Simple Playback Commands  CHANGED
-
-* **Play:** Play
-* **Pause:** Pause
-* **Stop:** Stop
-* **Previous:** Previous
-* **Next:** Next
-* **Update Spotify Tracklist:** spopUpdateTracklist
-* **Rebuild Volumio Library:** RebuildLibrary
