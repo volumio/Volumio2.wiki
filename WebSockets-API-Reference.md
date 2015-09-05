@@ -105,6 +105,23 @@ Where
 * **mute** if true, Volumio is muted
 * **service** current playback service (mpd, spop...)
 
+### Set the Volume
+
+```
+volume VolumeInteger
+```
+
+Where `VolumeInteger` is a numeric (0-100) volume level
+
+To mute/unmute
+
+```
+volume mute
+volume unmute
+```
+
+When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
+
 
 ### Browse Music Library 
 
@@ -181,6 +198,26 @@ This returns a list of available Music Sources
 GetQueue 
 ```
 
+The queue is a json object:
+```js
+[ { uri: 'NAS/Flac/Paolo Conte - 1984 - Paolo Conte [1995 Reissue]/10 - Macaco.flac',
+    service: 'mpd',
+    name: 'Macaco',
+    artist: 'Paolo Conte',
+    album: 'Paolo Conte',
+    type: 'track',
+    tracknumber: '0',
+    albumart: 'http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png' },
+  { uri: 'NAS/Flac/Paolo Conte - 1984 - Paolo Conte [1995 Reissue]/01 - Sparring Partner.flac',
+    service: 'mpd',
+    name: 'Sparring partner',
+    artist: 'Paolo Conte',
+    album: 'Paolo Conte',
+    type: 'track',
+    tracknumber: '1',
+    albumart: 'http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png' }]
+```
+
 
 ### Remove Item from queue 
 
@@ -198,22 +235,7 @@ addToQueue {'uri:uri'}
 
 where `uri` is the uri of the item we want to add 
 
-### Set the Volume
 
-```
-volume VolumeInteger
-```
-
-Where `VolumeInteger` is a numeric (0-100) volume level
-
-To mute/unmute
-
-```
-volume mute
-volume unmute
-```
-
-When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
 
 
 ### Playlist handling
@@ -366,4 +388,3 @@ Output:
 ```
 
 The reason field is set only if success is false
-
