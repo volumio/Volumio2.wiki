@@ -366,7 +366,7 @@ Input:
    }
 ```
 
-Response:
+Output:
 
 ```json
    {
