@@ -46,17 +46,17 @@ Reply:
 {"status":"play",
 "position":"0",
 "title":"Macaco",
-"artist":Paolo Conte,
-"album":Paolo Conte,
-"albumart":http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png,
-"seek":25390,
-"duration":146,
-"samplerate":44100,
-"bitdepth":16,
-"channels":2,
-"volume":100,
-"mute":false,
-"service":mpd}
+"artist":"Paolo Conte",
+"album":"Paolo Conte",
+"albumart":"http://img2-ak.lst.fm/i/u/300x300/1b82dd5e54554209bf2326ffb76f6814.png",
+"seek":"25390",
+"duration":"146",
+"samplerate":"44100",
+"bitdepth":"16",
+"channels":"2",
+"volume":"100",
+"mute":"false",
+"service":"mpd"}
 
 ```
 
