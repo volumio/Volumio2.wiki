@@ -43,7 +43,6 @@ GetState
 
 Reply:
 ```json
-{
 {"status":play,
 "position":0,
 "title":Macaco,
@@ -58,7 +57,7 @@ Reply:
 "volume":100,
 "mute":false,
 "service":mpd}
-}
+
 ```
 
 Where 
