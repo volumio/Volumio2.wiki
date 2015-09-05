@@ -237,6 +237,19 @@ playPlaylist uriplaylist (clear the queue, adds the playlist and play)
 enqueue uriplaylist
 ```
 
+#### createPlaylist
+
+This method creates a new playlist
+
+Input parameter:
+
+```json
+   {
+    "name":"myplaylist"
+   }
+```
+
+
 ### Simple Playback Commands  CHANGED
 
 * **Play:** Play
