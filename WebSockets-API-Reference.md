@@ -132,7 +132,7 @@ Output (through pushMultiRoomDevices socket.io event):
 					artist: artist,
 					track: track
 				}
-      ]};
+      ]
    }
 ```
 
