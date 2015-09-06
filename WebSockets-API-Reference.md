@@ -94,6 +94,49 @@ volume unmute
 
 When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
 
+### Multiroom
+```
+getMultiRoomDevices
+```
+
+Retrieves all devices connected to the same network.
+Input: None
+
+Output (through pushMultiRoomDevices socket.io event):
+
+```json
+   {
+      misc: {debug: true},
+      list: [
+         {
+				id:uuid,
+				host:'http://'+address+":"+port,
+				name:osname.capitalize(),
+				isSelf:isSelf,
+				state: {
+					status: status,
+					volume: volume,
+					mute: mute,
+					artist: artist,
+					track: track
+				},
+                                {
+				id:uuid,
+				host:'http://'+address+":"+port,
+				name:osname.capitalize(),
+				isSelf:isSelf,
+				state: {
+					status: status,
+					volume: volume,
+					mute: mute,
+					artist: artist,
+					track: track
+				}
+      ]};
+   }
+```
+
+
 
 ### Browse Music Library 
 
@@ -389,4 +432,3 @@ where:
 **IMPORTANT:** There should be no "-" in this call, due to FE parsing method (it converts / to -). So plugins and functions should not contain "-".
 
 Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
-
