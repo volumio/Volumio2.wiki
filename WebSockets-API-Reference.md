@@ -106,31 +106,31 @@ Output (through pushMultiRoomDevices socket.io event):
 
 ```json
    {
-      misc: {debug: true},
-      list: [
+      "misc": {"debug": true},
+      "list": [
          {
-				id:uuid,
-				host:'http://'+address+":"+port,
-				name:osname.capitalize(),
-				isSelf:isSelf,
-				state: {
-					status: status,
-					volume: volume,
-					mute: mute,
-					artist: artist,
-					track: track
+				"id":"uuid",
+				"host":"",
+				"name":"",
+				"isSelf":true|false,
+				"state": {
+					"status": "",
+					"volume": 0,
+					"mute": true|false,
+					"artist": "",
+					"track": ""
 				},
                                 {
-				id:uuid,
-				host:'http://'+address+":"+port,
-				name:osname.capitalize(),
-				isSelf:isSelf,
-				state: {
-					status: status,
-					volume: volume,
-					mute: mute,
-					artist: artist,
-					track: track
+				"id":"uuid",
+				"host":"",
+				"name":"",
+				"isSelf":true|false,
+				"state": {
+					"status": "",
+					"volume": 0,
+					"mute": true|false,
+					"artist": "",
+					"track": ""
 				}
       ]
    }
