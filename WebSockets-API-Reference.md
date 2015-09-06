@@ -258,6 +258,7 @@ where `uri` is the uri of the item we want to add
 ```
 createPlaylist
 deletePlaylist
+listPlaylist
 addToPlaylist
 removeFromPlaylist 
 playPlaylist
@@ -306,6 +307,24 @@ Output:
     "success":true|false
     "reason":"failure details"
    }
+```
+
+The reason field is set only if success is false
+
+#### listPlaylist
+
+This method lists all playlists in the system
+
+Input: None
+
+Output:
+
+```json
+   [
+     "playlistA",
+     "playlistB",
+     ...
+   ]
 ```
 
 The reason field is set only if success is false
