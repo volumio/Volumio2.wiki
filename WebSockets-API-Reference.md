@@ -317,7 +317,7 @@ This method lists all playlists in the system
 
 Input: None
 
-Output:
+Output (through event pushListPlaylist):
 
 ```json
    [
