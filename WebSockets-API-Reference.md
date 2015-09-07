@@ -26,7 +26,7 @@ connWebSocket.on('bringmepizza', function () {
 ## Events Documentation
 
 ### Basic Playback Commands 
-
+```
 **Play:** play
 **Pause:** pause
 **Stop:** stop
@@ -35,6 +35,7 @@ connWebSocket.on('bringmepizza', function () {
 **Seek** seek N (N is the time in seconds that the playback will keep)
 **Random** setRandom(true|false)
 **repeat** setRepeat(true|false)
+```
 
 ### Get Player State
 
