@@ -33,7 +33,8 @@ connWebSocket.on('bringmepizza', function () {
 **Previous:** previous
 **Next:** next
 **Seek** seek N (N is the time in seconds that the playback will keep)
-
+**Random** setRandom(true|false)
+**repeat** setRepeat(true|false)
 
 ### Get Player State
 
