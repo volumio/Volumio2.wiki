@@ -79,6 +79,14 @@ Where
 * **mute** if true, Volumio is muted
 * **service** current playback service (mpd, spop...)
 
+### Search
+
+```
+search {value:'query'}
+```
+
+Where query is my search query.
+
 ### Set the Volume
 
 ```
@@ -259,7 +267,7 @@ where `uri` is the uri of the item we want to add
 
 ```
 createPlaylist
-deletePlaylist
+deletePlaylist {value:playlistname}
 listPlaylist
 addToPlaylist
 removeFromPlaylist 
