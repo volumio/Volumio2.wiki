@@ -461,3 +461,53 @@ where:
 **IMPORTANT:** There should be no "-" in this call, due to FE parsing method (it converts / to -). So plugins and functions should not contain "-".
 
 Once the method returns, the result is pushed back to the client with the event 'pushMethod'.
+
+## Miscellaneous
+
+### Sleep & Alarm Clock
+
+```
+getSleep
+```
+
+Triggers : 
+
+```
+pushSleep {enabled:true|false, time:hh:mm:}
+```
+
+To set sleep mode: 
+
+```
+setSleep {enabled:true|false, time:hh:mm:}
+```
+
+```
+getAlarms 
+```
+
+Triggers:
+
+```
+pushAlarms {[{id:1,enabled:true, time:hh:mm, playlist:uriplaylist},{id:2,enabled:true, time:hh:mm, playlist:uriplaylist}]}
+```
+
+To add a new alarm: 
+
+```
+addAlarm {time:hh:mm, playlist:uriplaylist} 
+```
+When a new Playlist gets added, the Values enabled:true and id (as progressive numbering) are added by default by the Backend.
+
+To edit an alarm:
+
+```
+setAlarm {id:1,enabled:true, time:hh:mm, playlist:uriplaylist} 
+```
+Those values will replace the values of the correspondent playlist id.
+
+To remove an alarm:
+
+```
+removeAlarm {id:3}
+```
