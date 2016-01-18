@@ -1,6 +1,7 @@
 ## Introduction
 
 The most used API transport in Volumio2 is its Websockets API as it allows almost real time communication with multiple clients. Volumio's WebUI gets and sends data (almost) exclusively via WS. Volumio's WS layer is powered by [Socket.io](http://socket.io/).
+The WebSocket API interface is located at: https://github.com/volumio/Volumio2/blob/master/app/plugins/user_interfaces/websocket/index.js
 
 ## Scenarios
 
@@ -23,6 +24,19 @@ connWebSocket.on('bringmepizza', function () {
 });
 ```
 
+Typically, every message we send or receive to Volumio's Backend will have this structure:
+
+```js
+io.emit('message','data');
+```
+
+Where message can be for example "play" and data can be the song number.
+A good policy for sending data on emits is to configure them as objects: they're easier to parse and easily extendable. 
+So our message can be:
+
+```js
+io.emit('setVolume',{volume:30,mute=false}
+```
 ## Events Documentation
 
 ### Basic Playback Commands 
@@ -85,22 +99,16 @@ Where
 search {value:'query'}
 ```
 
-Where query is my search query.
+Where query is my search query. (note that for using live search, DO NOT send queries with less than 3 characters, they will dramatically slow search operations).
 
 ### Set the Volume
 
 ```
-volume VolumeInteger
+volume {vol:90,mute:false}
 ```
 
-Where `VolumeInteger` is a numeric (0-100) volume level
+Where `vol` is a numeric (0-100) volume level, and mute is a boolean
 
-To mute/unmute
-
-```
-volume mute
-volume unmute
-```
 
 When Volume is already muted, sending another "mute" emit will result in Volume being unmuted 
 
