@@ -268,8 +268,11 @@ addToQueue {'uri:uri'}
 
 where `uri` is the uri of the item we want to add 
 
+If we want to add an individual track from a .cue file:
 
-
+```
+addPlayCue {uri:'uriofsong',number:3}
+```
 
 ### Playlist handling
 
