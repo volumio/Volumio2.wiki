@@ -173,7 +173,7 @@ Where `objBrowseParameters` are the parameters we want to dig into. This returns
     list: [
       {service: 'mpd', type: 'song',  title: 'track a', artist: 'artist a', album: 'album', icon: 'music' uri: 'uri'},
       {type: 'folder',  title: 'folder a', icon: 'folder-open-o' uri: 'uri'},
-      {type: 'folder',  title: 'folder b', image: '//ip/image' uri: 'uri2'},
+      {type: 'folder',  title: 'folder b', albumart: '//ip/image' uri: 'uri2'},
       {type: 'playlist',  title: 'playlist', icon: 'bars' uri: 'uri4'}
     ]
   }
