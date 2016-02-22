@@ -210,8 +210,7 @@ This returns available filters (browse by)
 {name:'Tracks by Name', index: 'index:Tracks by Name'}
 ```
 
-### Get Music Sources (TO BE IMPLEMENTED) 
-
+### Get Music Sources 
 ```
 getBrowseSources
 ```
@@ -223,6 +222,53 @@ This returns a list of available Music Sources
 {name:'NAS', uri: 'nas'},
 {name:'Web Radio', uri: 'web-radio'},
 {name:'Spotify', uri: 'spotify'}
+```
+
+### Custom Browse Source
+
+This can be useful when creating a new plugin, to inject custom views in the browse sources panel, along with top-level custom actions.
+```js
+{
+  "name": "Custom Source",
+  "pluginName": "streaming_controller",
+  "pluginType": "music_service",
+  "uri": "stream",
+  "info": "Additional info",
+  "menuItems": [
+    {
+      "name": "play",
+      "socketCall": {
+        "emit": "callMethod",
+        "payload": {
+          "endpoint": "music_service/streaming_controller",
+          "method": "launchStream",
+          "data": ""
+        }
+      }
+    },
+    {
+      "name": "rip",
+      "socketCall": {
+        "emit": "callMethod",
+        "payload": {
+          "endpoint": "music_service/streaming_controller",
+          "method": "updateStream",
+          "data": ""
+        }
+      }
+    },
+    {
+      "name": "eject",
+      "socketCall": {
+        "emit": "callMethod",
+        "payload": {
+          "endpoint": "music_service/streaming_controller",
+          "method": "refreshStream",
+          "data": ""
+        }
+      }
+    }
+  ]}
 ```
 
 ### Get Current Play Queue
