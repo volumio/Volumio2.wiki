@@ -25,7 +25,7 @@ These are the required connection parameters:
 - IP: Volumio's IP
 - PORT: 22
 - AUTHENTICATION: password
-- USER: root
+- USER: volumio
 - PASSWORD: volumio
 - PROJECT FOLDER: /volumio/
 
